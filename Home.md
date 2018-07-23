@@ -1,0 +1,16 @@
+# Should You Consider IQOS as a great Alternative?
+
+The world was baffled when again in June 2014, Philip Morris International announced a less harmful method of smoking to stamp down the terrible outcomes. According to the organization, IQOS's unique technique of warming up the tube instead of being dependent on the flame to burn off it allows it to reduce up to 95 per cent of the toxic components.
+![](http://www.dailymagazine.news/news-images/a2ba1b1e59c43e5afee663ec4e93205c-690-460-Y.jpg)
+
+The IQOS cigarette buy is available in 25 countries. Previously subjected to testing in Japan, the product watched a whopping 72% decrease in smokers whereas just 7% of them had been addicted to vaping electronic nicotine liquids. Many conferences and meetings have been held with regard to IQOS HEETS, all agreeing upon the fascinating method of its in adding the best of vapes to get folks to give up smoking. It appears that the company's advertising campaigns are stretching to the USA and the UK to freshen the big Tobacco name to slip into the anti smoking community. Their target is to spread awareness and educate smokers about a better alternative rather than flatly asking them to give up smoking.
+
+## What is IQOS? Would it work for you?
+
+Philip Morris reported that the heatsticks are different from both conventional cigarettes and also electronic cigarettes. The e-cigarettes use a technology that vaporizes nicotine whereas heat-not-burn IQOS utilizes actual tobacco and heats it up to a heat of 350 degree Celsius that doesn't facilitate the release of dangerous chemicals, unlike conventional cigarettes that melt away at 600 degree Celsius.
+
+Approximately 5.6 million folks [buy iqos heatsticks](https://www.primesticks.com) and numerous of them have given up the smoking habit of theirs. Just before IQOS HEETS buy, be aware that the unit has three components. First of all, you've to place the heatstick to the heating compartment (IQOS holder). By clicking a button, you will now permit the stick to heat up and inhale the nicotine-induced vape that gives you an almost similar experience. The HEETS contain tobacco powder along with a hollow compartment in itself that makes it possible for the air to cool down before inhaling. Since the device isn't allowing the stick to burn, no carcinogens are released in the process. After trying to use it, you are able to easily dump the heatstick in a waste bin. The 3rd component is the charger.
+
+### What does the FDA have to point out about this?
+
+PMI applied for FDA approval on their invention just previous year while looking ahead to being a part of the cigarette industry. Although the approval hasn't come through still, the controversies that involve the brand are questioning advertising campaigns. While undistinguished scientists have submitted their proofs in the device being groundbreaking, the ad campaigns surrounding IQOS aren't well received. Manufacturers focus on marketing cigarettes with warnings to raise awareness, whereas IQOS doesn't indulge in the process. Before typing were buying IQOS in the USA recall that, it doesn't vouch for a complete absence of deadly compounds making it a little weak as a healthy choice.
